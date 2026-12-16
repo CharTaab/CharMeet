@@ -8,8 +8,8 @@ finds everything it reads. What changes:
   - the accent stays Chartaab's orange in both modes (the e2e tests expect --cm-primary #ff5b23): the speaking orange
   - new: --color-speak, --color-wait, --color-tile, --color-stage, --color-toolbar, --color-overlay, --color-recording,
     --font-mono, --size-body-fa and --leading-fa (styles.css applies those two under :lang(fa); a token file can't)
-  - type: IBM Plex Sans for Latin, Vazirmatn for Persian (both local files; the CSP allows nothing else). Vazirmatn
-    has the ZWNJ that Alexandria lacks, so Persian headings keep every character
+  - type: IBM Plex Sans for Latin, Estedad for Persian (both local files; the CSP allows nothing else). Estedad
+    has the ZWNJ, so Persian headings keep every character
   - the canvas stays exactly #ffffff and #121316, as the tests expect
 Values avoid / + * : ! because the snapshot validator refuses them.
 """
@@ -87,8 +87,8 @@ foundations = {
                   "card": colour("#1B1C22", "The card behind the faces."), "stage": colour("#0B0C0E", "A live call's stage, in either mode.")},
     },
     "font": {
-        "display": {"$type": "fontFamily", "$value": ["IBM Plex Sans", "Vazirmatn", "Tahoma", "sans-serif"], "$description": "Titles, at 600. Persian falls to Vazirmatn."},
-        "text": {"$type": "fontFamily", "$value": ["IBM Plex Sans", "Vazirmatn", "Tahoma", "sans-serif"], "$description": "The interface; Persian in Vazirmatn."},
+        "display": {"$type": "fontFamily", "$value": ["IBM Plex Sans", "Estedad", "Tahoma", "sans-serif"], "$description": "Titles, at 600. Persian falls to Estedad."},
+        "text": {"$type": "fontFamily", "$value": ["IBM Plex Sans", "Estedad", "Tahoma", "sans-serif"], "$description": "The interface; Persian in Estedad."},
         "mono": {"$type": "fontFamily", "$value": ["IBM Plex Mono", "ui-monospace", "Cascadia Mono", "Consolas", "monospace"], "$description": "Links, codes, time zones."},
         "weight": {"regular": {"$type": "fontWeight", "$value": 400}, "medium": {"$type": "fontWeight", "$value": 500},
                    "semibold": {"$type": "fontWeight", "$value": 600}, "bold": {"$type": "fontWeight", "$value": 700}},

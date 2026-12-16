@@ -5,7 +5,7 @@
 
 What it changes in the app (the theme layer only; the screens are for the team to build from brand/):
   packages/specimen/validate.mjs, sync.mjs, README.md   read the brand from the manifest; accept charmeet as well as chartaab
-  apps/portal/public/fonts/IBMPlex*                     the English interface and mono faces (Vazirmatn is already there)
+  apps/portal/public/fonts/IBMPlex*                     the English interface and mono faces (with Estedad, for Persian)
   apps/portal/src/styles.css                            Plex @font-face, Persian size under :lang(fa), the new --cm-* names, the brand
   apps/portal/src/brand.tsx (new), ui.tsx               the wordmark in both scripts; <Brand> shows the faces and the name
   apps/portal/public/, index.html                       favicon, touch and web app icons, manifest, the icon sprite
@@ -26,7 +26,7 @@ from outline import shape_d
 SKIP = {"_check", "_frames", "__pycache__", "node_modules", "board-v1", "board-v2"}
 PORTAL = REPO / "apps" / "portal"
 SPEC = REPO / "packages" / "specimen"
-FONTS = [("IBMPlexSans[wdth,wght].ttf", "IBMPlexSans-Variable.ttf"), ("IBMPlexMono-Regular.ttf", "IBMPlexMono-Regular.ttf"),
+FONTS = [("Estedad[wght].ttf", "Estedad.ttf"), ("Estedad-OFL.txt", "Estedad-OFL.txt"), ("IBMPlexSans[wdth,wght].ttf", "IBMPlexSans-Variable.ttf"), ("IBMPlexMono-Regular.ttf", "IBMPlexMono-Regular.ttf"),
          ("IBMPlexMono-Medium.ttf", "IBMPlexMono-Medium.ttf"), ("IBMPlexSans-OFL.txt", "IBMPlexSans-OFL.txt"), ("IBMPlexMono-OFL.txt", "IBMPlexMono-OFL.txt")]
 
 
@@ -77,8 +77,8 @@ SYNC = [
 ]
 
 STYLES = [
-    ("@font-face { font-family: Vazirmatn; src: url('/fonts/Vazirmatn.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }\n",
-     "@font-face { font-family: Vazirmatn; src: url('/fonts/Vazirmatn.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }\n"
+    ("@font-face { font-family: Estedad; src: url('/fonts/Estedad.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }\n",
+     "@font-face { font-family: Estedad; src: url('/fonts/Estedad.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }\n"
      "@font-face { font-family: 'IBM Plex Sans'; src: url('/fonts/IBMPlexSans-Variable.ttf') format('truetype'); font-weight: 100 700; font-stretch: 85% 100%; font-display: swap; }\n"
      "@font-face { font-family: 'IBM Plex Mono'; src: url('/fonts/IBMPlexMono-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }\n"
      "@font-face { font-family: 'IBM Plex Mono'; src: url('/fonts/IBMPlexMono-Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }\n"),
@@ -124,8 +124,6 @@ README = [("# Chartaab theme\n\nThe portal loads the published Chartaab export f
            "# CharMeet theme\n\nThe portal loads the published CharMeet export from Specimen before its component styles. CharMeet is a sub-brand of Chartaab in Specimen: its export keeps every Chartaab token name and adds CharMeet's own (the faces, the call's stage, Persian type sizes). `sync.mjs` takes CharMeet by default; `SPECIMEN_BRAND=chartaab` takes the parent's tokens instead, and `validate.mjs` accepts either."),
           ("2. Run `pnpm design:sync`. It discovers the published Chartaab version,", "2. Run `pnpm design:sync`. It discovers the published CharMeet version,")]
 
-NOTICE = [("Alexandria and Vazirmatn are distributed under the SIL Open Font License 1.1.",
-           "Alexandria, IBM Plex Sans, IBM Plex Mono and Vazirmatn are distributed under\nthe SIL Open Font License 1.1.")]
 
 
 def brand_tsx():
@@ -161,7 +159,6 @@ def main():
     edit(SPEC / "validate.mjs", VALIDATE, "the brand list")
     edit(SPEC / "sync.mjs", SYNC, "the brand")
     edit(SPEC / "README.md", README, "the theme notes")
-    edit(REPO / "NOTICE", NOTICE, "the font licences")
     for src, dst in FONTS:
         copy(ROOT / "fonts-src" / src, PORTAL / "public" / "fonts" / dst)
     edit(PORTAL / "src" / "styles.css", STYLES, "the theme")

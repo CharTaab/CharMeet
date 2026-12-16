@@ -1,5 +1,5 @@
 /*
- * CharMeet design tokens, version 2, from Specimen.
+ * CharMeet design tokens, version 3, from Specimen.
  * Modes: light (the default), dark. Switch with data-theme="dark" on any element; the dark mode also follows the system setting.
  * Use: @import "tokens.css"; then var(--name).
  * Generated: change the tokens in Specimen, not this file.
@@ -8,12 +8,12 @@
   --cut-large: 28px;
   --cut-small: 10px;
   --cut-medium: 16px;
-  --font-text: "IBM Plex Sans", "Vazirmatn", "Tahoma", sans-serif;
+  --font-text: "IBM Plex Sans", "Estedad", "Tahoma", sans-serif;
   --font-weight-bold: 700;
   --font-weight-medium: 500;
   --font-weight-regular: 400;
   --font-weight-semibold: 600;
-  --font-display: "IBM Plex Sans", "Vazirmatn", "Tahoma", sans-serif;
+  --font-display: "IBM Plex Sans", "Estedad", "Tahoma", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", "Consolas", monospace;
   --hole-gap: 6px;
   --hole-large: 18px;

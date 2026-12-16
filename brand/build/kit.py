@@ -31,7 +31,7 @@ def main():
     m.add("ui-kit", "ui/charmeet.css", "charmeet-css", "charmeet.css", "The components the screens are built from, on the token export and the --cm-* names. Plain CSS with logical properties.", ["css"])
     m.add("ui-kit", "ui-inventory.md", "ui-inventory", "UI inventory and audit", "The theme and test constraints, every screen and icon, and 50 UX problems with file and line.", ["audit"])
     for f, slug, name, desc in [("IBMPlexSans[wdth,wght].ttf", "ibm-plex-sans", "IBM Plex Sans, variable", "The interface and titles in English."),
-                                ("Vazirmatn[wght].ttf", "vazirmatn", "Vazirmatn, variable", "Everything in Persian, titles included."),
+                                ("Estedad[wght].ttf", "estedad", "Estedad, variable", "Everything in Persian, titles included."),
                                 ("IBMPlexMono-Regular.ttf", "ibm-plex-mono-regular", "IBM Plex Mono Regular", "Links, codes, time zones."),
                                 ("IBMPlexMono-Medium.ttf", "ibm-plex-mono-medium", "IBM Plex Mono Medium", "Codes in fields.")]:
         m.add("fonts", f"fonts-src/{f}", slug, name, desc + " SIL Open Font License.", ["font"])

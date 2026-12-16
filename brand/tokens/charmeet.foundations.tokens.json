@@ -499,21 +499,21 @@
    "$type": "fontFamily",
    "$value": [
     "IBM Plex Sans",
-    "Vazirmatn",
+    "Estedad",
     "Tahoma",
     "sans-serif"
    ],
-   "$description": "Titles, at 600. Persian falls to Vazirmatn."
+   "$description": "Titles, at 600. Persian falls to Estedad."
   },
   "text": {
    "$type": "fontFamily",
    "$value": [
     "IBM Plex Sans",
-    "Vazirmatn",
+    "Estedad",
     "Tahoma",
     "sans-serif"
    ],
-   "$description": "The interface; Persian in Vazirmatn."
+   "$description": "The interface; Persian in Estedad."
   },
   "mono": {
    "$type": "fontFamily",

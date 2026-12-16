@@ -167,7 +167,7 @@ def chartaab_symbol():
 
 
 def endorsement(color=INK, size=58, lang="en"):
-    text, font = (ENDORSE, "Alexandria[wght].ttf") if lang == "en" else (ENDORSE_FA, "Vazirmatn[wght].ttf")
+    text, font = ENDORSE if lang == "en" else ENDORSE_FA, "Estedad[wght].ttf"
     w = Word(font, text, size, {"wght": 500}, keep_dots=True)
     sym = size * 1.08
     gap = size * .42

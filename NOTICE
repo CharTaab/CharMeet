@@ -6,8 +6,9 @@ The license does not grant rights to CharTaab branding or trademarks.
 The bundled CharTaab design snapshot is provided for use with CharMeet.
 Public redistribution of the snapshot requires permission from CharTaab.
 
-Alexandria, IBM Plex Sans, IBM Plex Mono and Vazirmatn are distributed under
-the SIL Open Font License 1.1.
+Estedad, IBM Plex Sans and IBM Plex Mono are distributed under the SIL Open
+Font License 1.1. Estedad is Chartaab's build of version 8.5, with a slightly
+wider word space, a shorter hyphen and narrower separators among tabular figures.
 Their copyright and license texts are in apps/portal/public/fonts and ship
 with the portal. The portal build includes the licenses of bundled libraries
 at /licenses/third-party.md. Other dependencies retain their own licenses.

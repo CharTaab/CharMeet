@@ -2,7 +2,7 @@
 title: Type and Persian
 section: Foundations
 ---
-**IBM Plex Sans** sets English. **Vazirmatn** sets Persian, titles included: Alexandria has no zero-width non-joiner, so a heading like «نمای کلی جلسه‌ها» lost a character. **IBM Plex Mono** sets links, codes and time zones. All three are local files, as the CSP requires.
+**IBM Plex Sans** sets English. **Estedad**, Chartaab's own family, sets Persian, titles included. It has the zero-width non-joiner, so a heading like «نمای کلی جلسه‌ها» keeps every character. **IBM Plex Mono** sets links, codes and time zones. All three are local files, as the CSP requires.
 
 ## Persian
 
@@ -13,4 +13,4 @@ section: Foundations
 - **Mirroring.** Chevrons and arrows flip. The camera, the microphone and the faces don't.
 - **The name.** The header shows «چارمیت» in Persian and CharMeet in English.
 
-{{asset fonts/vazirmatn}}
+{{asset fonts/estedad}}

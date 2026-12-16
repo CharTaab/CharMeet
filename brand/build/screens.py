@@ -229,7 +229,7 @@ def live_host():
             f'<h2 style="font-size:16px;margin-top:12px;display:flex;gap:8px;align-items:center">{ic("people", "i i20")}In the meeting <span class="muted" style="margin-inline-start:auto">4</span></h2>'
             f'<div class="list" style="color:#F1F1F3">' + "".join(f'<div class="li" style="border-color:#2C2E33">{av(i, i == "SK")}<span class="grow"><b>{nm}</b><small style="color:#A4A6AD">{r}</small></span></div>' for i, nm, r in
                                                        (("SK", "Sara Karimi", "Co-host"), ("LR", "Leila Rezaei", "Member"), ("MS", "Mahdi Salehi", "Member"), ("NA", "Nima Ahmadi", "Host, you"))) + "</div></aside>")
-    stage = (f'<div class="stage"><div class="stage-top">{sym(24)}<b>Design review</b><span class="muted" style="color:#A4A6AD;font-variant-numeric:tabular-nums">06:12</span>'
+    stage = (f'<div class="stage"><div class="stage-top">{sym(24)}<b>Design review</b><span class="muted" style="color:#A4A6AD">06:12</span>'
              f'<span class="rec"><i></i>Recording</span><span style="flex:1"></span><span class="btn sm" style="background:#2C2E35;color:#F1F1F3">{ic("link")}Copy link</span></div>'
              f'<div class="tiles">{th}</div>'
              f'<div class="toolbar"><span class="cbtn on" title="Microphone">{ic("mic", "i i20")}</span><span class="cbtn on" title="Camera">{ic("video", "i i20")}</span>'
@@ -396,7 +396,7 @@ def fonts_css(prefix="../../fonts-src/"):
     return (f"@font-face{{font-family:'IBM Plex Sans';src:url('{prefix}IBMPlexSans[wdth,wght].ttf') format('truetype');font-weight:100 700;font-stretch:85% 100%}}"
             f"@font-face{{font-family:'IBM Plex Mono';src:url('{prefix}IBMPlexMono-Regular.ttf') format('truetype');font-weight:400}}"
             f"@font-face{{font-family:'IBM Plex Mono';src:url('{prefix}IBMPlexMono-Medium.ttf') format('truetype');font-weight:500}}"
-            f"@font-face{{font-family:Vazirmatn;src:url('{prefix}Vazirmatn[wght].ttf') format('truetype');font-weight:100 900}}")
+            f"@font-face{{font-family:Estedad;src:url('{prefix}Estedad[wght].ttf') format('truetype');font-weight:100 900}}")
 
 
 def page_html(s):

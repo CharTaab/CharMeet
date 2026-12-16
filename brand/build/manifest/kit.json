@@ -201,9 +201,9 @@
  },
  {
   "collection": "fonts",
-  "file": "fonts-src/Vazirmatn[wght].ttf",
-  "slug": "vazirmatn",
-  "name": "Vazirmatn, variable",
+  "file": "fonts-src/Estedad[wght].ttf",
+  "slug": "estedad",
+  "name": "Estedad, variable",
   "description": "Everything in Persian, titles included. SIL Open Font License.",
   "tags": [
    "font"

@@ -8,7 +8,7 @@ The kit lives in `brand/` in the repository. Rebuild it with `bash brand/build/m
 
 - **The theme snapshot.** `packages/specimen/snapshot/tokens.css` and `manifest.json` are now Specimen's export of **CharMeet**. Every name Chartaab's export had is still there. The orange and the canvas colours are unchanged, so the tests that pin them still pass.
 - **The snapshot scripts.** `packages/specimen/sync.mjs` and `validate.mjs` read the brand from the manifest. They accept `charmeet` (header "CharMeet design tokens, version N, from Specimen.") as well as `chartaab`, and the sync pulls from `/brands/charmeet`.
-- **Fonts.** IBM Plex Sans and IBM Plex Mono are added to `apps/portal/public/fonts`, with their licences. Vazirmatn is already there.
+- **Fonts.** IBM Plex Sans and IBM Plex Mono are added to `apps/portal/public/fonts`, with their licences. Estedad, for Persian, replaces Alexandria and Vazirmatn.
 - **`styles.css`.**
   - the Plex `@font-face` rules;
   - Persian size and leading under `:lang(fa)`;
