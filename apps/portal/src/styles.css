@@ -243,6 +243,10 @@ form.actions > label { flex: 1 1 16rem; }
   .brand-card { min-block-size: calc(var(--space-24) * 2.8); }
   .brand-card p { margin-block-start: 0; }
 }
+@media (max-width: 440px) {
+  .week-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .week-strip .week-day { padding-inline: 0; }
+}
 @media (max-width: 390px) {
   .meeting-row { grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-2); }
   .row-arrow { display: none; }
