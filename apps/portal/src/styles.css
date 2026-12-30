@@ -96,7 +96,10 @@ input[type="checkbox"] { inline-size: var(--icon-medium); block-size: var(--icon
   color: var(--cm-text); background: transparent; padding-inline: var(--space-4); text-decoration: none;
   font-weight: var(--font-weight-semibold); transition: background-color var(--cm-motion-duration) var(--motion-ease);
 }
-.button { align-self: flex-start; }
+.button { align-self: flex-start; max-inline-size: 100%; padding-block: var(--space-2); overflow-wrap: anywhere; text-align: center; }
+.actions > .button { align-self: center; }
+form.actions > .button { align-self: flex-end; }
+form.actions > label { flex: 1 1 16rem; }
 .icon-button { padding-inline: var(--space-2); }
 .button.primary { color: var(--cm-on-primary); background: var(--cm-primary); }
 .button.primary:enabled:hover, a.button.primary:hover { background: var(--cm-primary-hover); }
@@ -231,7 +234,9 @@ input[type="checkbox"] { inline-size: var(--icon-medium); block-size: var(--icon
   .workspace-header { min-block-size: var(--layout-top-bar); padding-inline: var(--space-4); }
   .sidebar { display: none; border-inline-end: 0; border-block-end: 1px solid var(--cm-border); gap: var(--space-4); }
   .sidebar.expanded, .mobile-nav { display: flex; }
-  .two-column, .schedule-grid { grid-template-columns: 1fr; }
+  .two-column, .schedule-grid { grid-template-columns: minmax(0, 1fr); }
+  form.actions > .button { flex: 1 1 auto; }
+  .account-row > span { min-inline-size: 0; overflow-wrap: anywhere; }
   .entry { grid-template-columns: 1fr; min-block-size: 0; align-items: start; gap: var(--space-6); }
   .sign-in-header { position: static; inline-size: auto; }
   .entry-form { padding-block: var(--space-6); }
